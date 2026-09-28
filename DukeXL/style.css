@@ -1752,16 +1752,20 @@ body {margin: 0;}
 }
 
 /* 8. 다운로드 링크 스타일 */
-.red-link {
-    color: #ff2a2a;
+.spec-section a.red-link,
+.spec-section a.red-link:link,
+.spec-section a.red-link:visited,
+.spec-section a.red-link:hover,
+.spec-section a.red-link:active {
+    color: #ff2a2a !important;
     text-decoration: none;
     font-weight: 500;
     font-size: 20px;
     transition: opacity 0.3s ease;
 }
 
-.red-link:hover {
-    opacity: 0.7;           
+.spec-section a.red-link:hover {
+    opacity: 0.7;
 }
 
 
