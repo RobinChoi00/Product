@@ -1,0 +1,54 @@
+<!-- more -->
+<div style="min-height: 200px;" id="achilles-content-anchor">
+<p style="text-align: center; color: #999; padding: 50px;">Loading Achilles Product Detail...</p>
+</div>
+<p><script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script> <script>
+    (function () {
+        var baseURL = "https://RobinChoi00.github.io/Product/Achilles/";
+        var v = new Date().getTime();
+
+        if (!$('link[href*="globalProductDescription.css"]').length) {
+            $('head').append('<link rel="stylesheet" href="https://ota-shawn.github.io/Products/globalProductDescription.css" type="text/css" />');
+        }
+
+        if (!$('link[href*="Product/CustomStyle.css"]').length) {
+            $('head').append(`<link rel="stylesheet" href="${baseURL}../CustomStyle.css?v=${v}" type="text/css" />`);
+        }
+
+        if (!$('link[href*="Achilles/Achilles_style.css"]').length) {
+            $('head').append(`<link rel="stylesheet" href="${baseURL}Achilles_style.css?v=${v}" type="text/css" />`);
+        }
+
+        $('head').append(`<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">`);
+
+        $.ajax({
+            url: baseURL + "Achilles.html",
+            data: { v: v },
+            dataType: "html",
+            success: function (data) {
+                var parser = new DOMParser();
+                var doc = parser.parseFromString(data, "text/html");
+                var $content = $(doc.body).contents();
+
+                $content.find('img').each(function () {
+                    var src = $(this).attr('src');
+                    if (src && !src.startsWith('http')) {
+                        $(this).attr('src', baseURL + src);
+                    }
+                });
+
+                $content.find('script').remove();
+
+                $('#achilles-content-anchor').empty().append($content);
+
+                var script = document.createElement("script");
+                script.src = baseURL + "Achilles_script.js?v=" + v;
+                script.defer = true;
+                document.body.appendChild(script);
+            },
+            error: function () {
+                $('#achilles-content-anchor').html('<p style="color:red; text-align:center; padding: 50px;">Failed to load Achilles content. Please check the repository path.</p>');
+            }
+        });
+    })();
+</script></p>

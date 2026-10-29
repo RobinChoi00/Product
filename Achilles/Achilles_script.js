@@ -62,10 +62,16 @@ function showSlide(index) {
   currentSlide = index;
 }
 
-// 초기 설정
-window.addEventListener("DOMContentLoaded", () => {
+// 일반 페이지와 AJAX로 삽입된 페이지 모두에서 초기화
+function initializeAchillesSlider() {
   showSlide(0);
-});
+}
+
+if (document.readyState === "loading") {
+  window.addEventListener("DOMContentLoaded", initializeAchillesSlider, { once: true });
+} else {
+  initializeAchillesSlider();
+}
 
 // 화살표 클릭 이벤트
 arrows.forEach((arrow) => {

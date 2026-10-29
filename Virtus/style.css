@@ -3260,16 +3260,20 @@ html, body {
 }
 
 /* 8. 다운로드 링크 스타일 */
-.red-link {
-    color: #ff4d4d;         
-    text-decoration: none;  
+.spec-section a.red-link,
+.spec-section a.red-link:link,
+.spec-section a.red-link:visited,
+.spec-section a.red-link:hover,
+.spec-section a.red-link:active {
+    color: #ff2a2a !important;
+    text-decoration: none;
     font-weight: 500;
     font-size: 20px;
-    transition: opacity 0.3s ease; /* 부드러운 전환 효과 추가 */
+    transition: opacity 0.3s ease;
 }
 
-.red-link:hover {
-    opacity: 0.7;           
+.spec-section a.red-link:hover {
+    opacity: 0.7;
 }
 
 
