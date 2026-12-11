@@ -4,19 +4,19 @@ var baseURL = "https://RobinChoi00.github.io/Product/Forma/";
 
 var slideData = [
     {
-        chair: baseURL + "Proof/5.forma_colors_all.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.forma_colors_all.png",
         name: "All"
     },
     {
-        chair: baseURL + "Proof/3.forma_color_black.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.forma_color_black.png",
         name: "Black"
     },
     {
-        chair: baseURL + "Proof/4.forma_color_brown.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.forma_color_brown.png",
         name: "Brown"
     },
     {
-        chair: baseURL + "Proof/2.forma_color_taupe.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.forma_color_taupe.png",
         name: "Taupe"
     }
 ];
