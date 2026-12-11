@@ -7,19 +7,19 @@ var baseURL = "https://RobinChoi00.github.io/Product/SignatureII/";
 // Index 2: Brown
 var slideData = [
     {
-        chair: baseURL + "images/2.Signature2_all_color.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.Signature2_all_color.png",
         name: "All"
     },
     {
-        chair: baseURL + "images/3.Signature2_Black.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.Signature2_Black.png",
         name: "Black"
     },
     {
-        chair: baseURL + "images/4.Signature2_Brown.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.Signature2_Brown.png",
         name: "Brown"
     },
     {
-        chair: baseURL + "images/5.Signature2_Taupe.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.Signature2_Taupe.png",
         name: "Taupe"
     }
 ];
