@@ -10,15 +10,15 @@ var baseURL = "https://RobinChoi00.github.io/Product/Plantaris/";
 // Index 2: Brown
 var slideData = [
     {
-        chair: baseURL + "images/3.plantaris_colors_both.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.plantaris_colors_both.png",
         name: "All"
     },
     {
-        chair: baseURL + "images/3.plantaris_color_black.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.plantaris_color_black.png",
         name: "Black"
     },
     {
-        chair: baseURL + "images/2.plantaris_color_brown.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.plantaris_color_brown.png",
         name: "Brown"
     }
 ];
