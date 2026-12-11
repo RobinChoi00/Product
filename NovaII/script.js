@@ -10,19 +10,19 @@ var baseURL = "https://RobinChoi00.github.io/Product/NovaII/";
 // Index 2: Brown
 var slideData = [
     {
-        chair: baseURL + "images/nova_II_colors_all.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/nova_II_colors_all.png",
         name: "All"
     },
     {
-        chair: baseURL + "images/3.nova_II_color_black.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.nova_II_color_black.png",
         name: "Black"
     },
     {
-        chair: baseURL + "images/nova_II_color_brown.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/nova_II_color_brown.png",
         name: "Brown"
     },
     {
-        chair: baseURL + "images/2.nova_II_color_taupe.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.nova_II_color_taupe.png",
         name: "Taupe"
     }
 ];
