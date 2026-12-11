@@ -10,19 +10,19 @@ var baseURL = (function () {
 
 var slideData = [
     {
-        chair: baseURL + "images/5.remedy_colors_all.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.remedy_colors_all.png",
         name: "All"
     },
     {
-        chair: baseURL + "images/3.remedy_color_black.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.remedy_color_black.png",
         name: "Black"
     },
     {
-        chair: baseURL + "images/4.remedy_color_brown.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.remedy_color_brown.png",
         name: "Brown"
     },
     {
-        chair: baseURL + "images/2.remedy_color_taupe.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.remedy_color_taupe.png",
         name: "Taupe"
     }
 ];
