@@ -10,15 +10,15 @@ var baseURL = "https://RobinChoi00.github.io/Product/Hypnos4D/";
 // Index 2: Brown
 var slideData = [
     {
-        chair: baseURL + "images/2.Hypnos_Hypnos_AllColor.jpg",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.Hypnos_Hypnos_AllColor.jpg",
         name: "All"
     },
     {
-        chair: baseURL + "images/3.Hypnos_Hypnos_Black.jpg",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.Hypnos_Hypnos_Black.jpg",
         name: "Black"
     },
     {
-        chair: baseURL + "images/4.Hypnos_Brown1.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.Hypnos_Brown1.png",
         name: "Brown"
     }
 ];
