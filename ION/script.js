@@ -12,27 +12,27 @@ var baseURL = (function () {
 var slideData = [
     {
         // 0번: All (png)
-        chair: baseURL + "images/0.ion_color_both.png", 
-        btnNormal: baseURL + "images/7.ion_swatch_all.png",
-        btnSelected: baseURL + "images/10.ion_swatch_all_selected.png"
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/0.ion_color_both.png", 
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/7.ion_swatch_all.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/10.ion_swatch_all_selected.png"
     },
     {
         // 1번: Black (⚠️중요: 실제 파일이 jpg라면 .jpg로 고치세요!)
-        chair: baseURL + "images/3.ion_color_black.png", 
-        btnNormal: baseURL + "images/8.ion_swatch_black.png",
-        btnSelected: baseURL + "images/11.ion_swatch_black_selected.png"
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.ion_color_black.png", 
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/8.ion_swatch_black.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/11.ion_swatch_black_selected.png"
     },
     {
         // 2번: Brown (⚠️중요: 실제 파일이 jpg라면 .jpg로 고치세요!)
-        chair: baseURL + "images/2.ion_color_brown.png", 
-        btnNormal: baseURL + "images/9.ion_swatch_brown.png",
-        btnSelected: baseURL + "images/12.ion_swatch_brown_selected.png"
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.ion_color_brown.png", 
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/9.ion_swatch_brown.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/12.ion_swatch_brown_selected.png"
     },
     {
         // 3번: Taupe
-        chair: baseURL + "images/3.ion_color_taupe.png",
-        btnNormal: baseURL + "images/13.ion_swatch_taupe.png",
-        btnSelected: baseURL + "images/13.ion_swatch_taupe_selected.png"
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.ion_color_taupe.png",
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/13.ion_swatch_taupe.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/13.ion_swatch_taupe_selected.png"
     }
 ];
 
