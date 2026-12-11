@@ -10,27 +10,27 @@ var baseURL = (function () {
 
 var slideData = [
     {
-        chair: baseURL + "images/5.quantum2_color_brown.png",
-        btnNormal: baseURL + "images/9.quantum2_swatch_all.png",
-        btnSelected: baseURL + "images/13.quantum2_swatch_all_selected.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.quantum2_color_brown.png",
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/9.quantum2_swatch_all.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/13.quantum2_swatch_all_selected.png",
         name: "All"
     },
     {
-        chair: baseURL + "images/3.quantum2_color_black.png",
-        btnNormal: baseURL + "images/10.quantum2_swatch_black.png",
-        btnSelected: baseURL + "images/14.quantum2_swatch_black_selected.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.quantum2_color_black.png",
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/10.quantum2_swatch_black.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/14.quantum2_swatch_black_selected.png",
         name: "Black"
     },
     {
-        chair: baseURL + "images/4.quantum2_color_brown.png",
-        btnNormal: baseURL + "images/11.quantum2_swatch_brown.png",
-        btnSelected: baseURL + "images/15.quantum2_swatch_brown_selected.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.quantum2_color_brown.png",
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/11.quantum2_swatch_brown.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/15.quantum2_swatch_brown_selected.png",
         name: "Brown"
     },
     {
-        chair: baseURL + "images/2.quantum2_color_taupe.png",
-        btnNormal: baseURL + "images/12.quantum2_swatch_taupe.png",
-        btnSelected: baseURL + "images/16.quantum2_swatch_taupe_selected.png",
+        chair: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.quantum2_color_taupe.png",
+        btnNormal: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/12.quantum2_swatch_taupe.png",
+        btnSelected: "https://cdn.shopify.com/s/files/1/0086/1297/0558/files/16.quantum2_swatch_taupe_selected.png",
         name: "Taupe"
     }
 ];

@@ -353,7 +353,7 @@ img {
 
 .q2-card.beige.q2-rollers-card {
     background-color: var(--q2-beige);
-    background-image: url("images/39.quantum2_bg_foot.png");
+    background-image: url("https://cdn.shopify.com/s/files/1/0086/1297/0558/files/39.quantum2_bg_foot.png");
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
@@ -452,7 +452,7 @@ img {
 /* Studio photo fills the SL card; chair + copy sit on top of it. */
 .q2-card.beige.q2-sl {
     background-color: var(--q2-beige);
-    background-image: url("images/25.quantum2_SL.png");
+    background-image: url("https://cdn.shopify.com/s/files/1/0086/1297/0558/files/25.quantum2_SL.png");
     background-size: cover;
     background-position: center bottom;
     background-repeat: no-repeat;
@@ -467,7 +467,7 @@ img {
 
 .q2-card.beige.q2-bodyscan {
     background-color: var(--q2-beige);
-    background-image: url("images/28.quantum2_bg_body-scan.png");
+    background-image: url("https://cdn.shopify.com/s/files/1/0086/1297/0558/files/28.quantum2_bg_body-scan.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -482,7 +482,7 @@ img {
 
 .q2-card.beige.q2-remote {
     background-color: var(--q2-beige);
-    background-image: url("images/49.quantum2_bg_touchscreen.png");
+    background-image: url("https://cdn.shopify.com/s/files/1/0086/1297/0558/files/49.quantum2_bg_touchscreen.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -630,7 +630,7 @@ img {
     border-radius: var(--q2-radius);
     overflow: hidden;
     background-color: rgb(234, 224, 209);
-    background-image: url("images/60.quantum2_bg_details.jpg");
+    background-image: url("https://cdn.shopify.com/s/files/1/0086/1297/0558/files/60.quantum2_bg_details.jpg");
     background-size: 100% auto;
     background-position: center top;
     background-repeat: no-repeat;
@@ -697,7 +697,7 @@ img {
     grid-template-columns: 1fr 1fr;
     border-bottom: 1px solid var(--q2-brown);
     background-color: #d9ccbc;
-    background-image: url("images/62.quantum2_compare_bar.png");
+    background-image: url("https://cdn.shopify.com/s/files/1/0086/1297/0558/files/62.quantum2_compare_bar.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
